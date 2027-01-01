@@ -1,0 +1,14 @@
+{
+ "versionCode": 32,
+ "versionName": "31",
+ "notes": [
+  "Softer rest alarm that matches the test sound",
+  "One reminder if the next set isn't logged after another full rest",
+  "HOW TO button that opens a video for each exercise",
+  "Corrected exercise names",
+  "Update button in Settings"
+ ],
+ "apk": "Fitness-HQ-v31.apk",
+ "size": 3581124,
+ "sha256": "2d4198700fc03ebd8ec38686c22fc6d925cca08d6e58f0860f2b57815f483d3a"
+}
